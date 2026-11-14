@@ -7,6 +7,7 @@ import Impact from '@/components/Impact'
 import InterestedForm from '@/components/Intrestedform'
 import Blog from '@/components/Blog'
 import Hero1 from '@/components/Hero1'
+import FeedBySDF from '@/components/FeedBySDF'
 
 export default function Home() {
   return(
@@ -16,6 +17,7 @@ export default function Home() {
       <Overview />
       <Mission />
       <Impact />
+      <FeedBySDF />
       <InterestedForm />
       <Blog />
     </main>

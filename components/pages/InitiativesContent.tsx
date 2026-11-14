@@ -1,76 +1,75 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 import { motion } from "motion/react";
 import Image from "next/image";
-import ImagePlaceholder from "@/components/ImagePlaceholder";
 import ProgramGallery from "@/components/ProgramGallery";
 import type { Program } from "@/lib/programs";
 
 const gurujiMeetings: Program = {
     folder: "GurujiMeetings",
     title: "Guruji's Meetings",
-    desc: "Gatherings and darshans with Guruji — moments of guidance, blessing and connection with the community.",
+    desc: "Gatherings and darshans with Guruji â€” moments of guidance, blessing and connection with the community.",
     images: [
         {
             src: "/guruji-meeting-mohan-bhagwat-02.jpeg",
-            title: "Guruji with Dr. Mohan Bhagwat",
-            description: "Dr. Mohan Bhagwat, Sarsanghchalak (Chief) of the RSS.",
+            title: "Guruji with Dr. Mohan Bhagwat Ji",
+            description: "Dr. Mohan Bhagwat Ji, Sarsanghchalak (Chief) of the RSS.",
         },
         {
             src: "/guruji-meeting-mohan-bhagwat-01.jpeg",
-            title: "Guruji with Dr. Mohan Bhagwat",
-            description: "Dr. Mohan Bhagwat, Sarsanghchalak (Chief) of the RSS.",
+            title: "Guruji with Dr. Mohan Bhagwat Ji",
+            description: "Dr. Mohan Bhagwat Ji, Sarsanghchalak (Chief) of the RSS.",
         },
         {
             src: "/sdf (71).webp",
-            title: "Guruji with Shri Gajendra Singh Shekhawat",
+            title: "Guruji with Shri Gajendra Singh Shekhawat Ji",
             description: "Union Cabinet Minister, Government of India",
         },
         {
             src: "/sdf (68).webp",
-            title: "Guruji with Shri Rajendra Vishwanath Arlekar",
+            title: "Guruji with Shri Rajendra Vishwanath Arlekar Ji",
             description: "Governor of Tamil Nadu, at Raj Bhavan.",
         },
         {
             src: "/sdf (25).webp",
-            title: "Guruji with Shri Rajendra Vishwanath Arlekar",
+            title: "Guruji with Shri Rajendra Vishwanath Arlekar Ji",
             description: "Governor of Tamil Nadu, at Raj Bhavan.",
         },
         {
             src: "/sdf (3).webp",
-            title: "Guruji with Shri Rajendra Vishwanath Arlekar",
+            title: "Guruji with Shri Rajendra Vishwanath Arlekar Ji",
             description: "Governor of Tamil Nadu, at Raj Bhavan.",
         },
         {
             src: "/sdf (2).webp",
-            title: "Guruji with Shri Rajendra Vishwanath Arlekar",
+            title: "Guruji with Shri Rajendra Vishwanath Arlekar Ji",
             description: "Governor of Tamil Nadu, at Raj Bhavan.",
         },
         {
             src: "/sdf (69).webp",
-            title: "Guruji with Shri Ramdas Athawale",
+            title: "Guruji with Shri Ramdas Athawale Ji",
             description: "Union Minister of State for Social Justice and Empowerment",
         },
         {
             src: "/sdf (73).webp",
-            title: "Guruji with Shri Brajesh Pathak",
+            title: "Guruji with Shri Brajesh Pathak Ji",
             description: "Deputy Chief Minister and Minister for Medical Health & Family Welfare, Uttar Pradesh",
         },
         {
             src: "/sdf (5).webp",
-            title: "Guruji with Shri Alok Kumar",
-            description: "Shri Alok Kumar, the International President of the Vishva Hindu Parishad (VHP).",
+            title: "Guruji with Shri Alok Kumar Ji",
+            description: "Shri Alok Kumar Ji, the International President of the Vishva Hindu Parishad (VHP).",
         },
         {
             src: "/sdf (48).webp",
-            title: "Guruji with Shri Alok Kumar",
-            description: "Shri Alok Kumar, the International President of the Vishva Hindu Parishad (VHP).",
+            title: "Guruji with Shri Alok Kumar Ji",
+            description: "Shri Alok Kumar Ji, the International President of the Vishva Hindu Parishad (VHP).",
         },
         {
             src: "/sdf (39).webp",
-            title: "Guruji with Shri Alok Kumar",
-            description: "Shri Alok Kumar, the International President of the Vishva Hindu Parishad (VHP).",
+            title: "Guruji with Shri Alok Kumar Ji",
+            description: "Shri Alok Kumar Ji, the International President of the Vishva Hindu Parishad (VHP).",
         },
     ],
 };
@@ -198,28 +197,43 @@ const kumbhMela: Program = {
 
 const oneNationOneElectionUttarakhand: Program = {
     folder: "OneNationOneElectionUttarakhand",
-    title: "One Nation One Election — Uttarakhand",
+    title: "One Nation One Election at Uttarakhand",
     desc: "Moments from the One Nation One Election initiative in Uttarakhand.",
     images: [
         {
             src: "/one-nation-one-election-uttarakhand-01.jpg",
             title: "Sant Samagam",
-            description: "One Nation, One Election — Uttarakhand.",
+            description: "One Nation, One Election at Uttarakhand.",
         },
         {
             src: "/one-nation-one-election-uttarakhand-02.jpg",
             title: "Sant Samagam",
-            description: "One Nation, One Election — Uttarakhand.",
+            description: "One Nation, One Election at  Uttarakhand.",
         },
         {
             src: "/one-nation-one-election-uttarakhand-03.jpg",
             title: "Sant Samagam",
-            description: "One Nation, One Election — Uttarakhand.",
+            description: "One Nation, One Election at Uttarakhand.",
         },
         {
             src: "/one-nation-one-election-uttarakhand-04.jpg",
             title: "Sant Samagam",
-            description: "One Nation, One Election — Uttarakhand.",
+            description: "One Nation, One Election at Uttarakhand.                                                                              BNMGN Uttarakhand.",
+        },
+        {
+            src: "/ONOE-08.webp",
+            title: "Sant Samagam",
+            description: "One Nation, One Election at Uttarakhand.                                                                              BNMGN Uttarakhand.",
+        },
+        {
+            src: "/ONOE-09.webp",
+            title: "Sant Samagam",
+            description: "One Nation, One Election at Uttarakhand.                                                                              BNMGN Uttarakhand.",
+        },
+        {
+            src: "/ONOE-10.webp",
+            title: "Sant Samagam",
+            description: "One Nation, One Election at Uttarakhand.                                                                              BNMGN Uttarakhand.",
         },
     ],
 };
@@ -277,62 +291,93 @@ const goaSpiritualFestival: Program = {
         {
             src: "/sacredpooja-14.webp",
             title: "Goa Spiritual Festival",
-            description: "A sacred gathering during the Goa Spiritual Festival.",
+            description: "Guruji with Governor of Goa, Shri. Pusapati Ashok Gajapathi Raju and Padma Shri Sadguru Brahmeshanand Acharya Swamiji",
         },
         {
             src: "/sacredpooja-11.webp",
             title: "Goa Spiritual Festival",
-            description: "A devotional moment from the Goa Spiritual Festival.",
+            description: "Guruji with Padma Shri Sadguru Brahmeshanand Acharya Swamiji",
         },
         {
             src: "/sacredpooja-12.webp",
             title: "Goa Spiritual Festival",
-            description: "A moment of blessing during the Goa Spiritual Festival.",
+            description: "Guruji with Shri Sudin Dhavalikar (Cabinet Minister in the Government of Goa)",
         },
         {
             src: "/sacredpooja-13.webp",
             title: "Goa Spiritual Festival",
-            description: "A sacred ritual during the Goa Spiritual Festival.",
+            description: "Guruji with Padma Shri Sadguru Brahmeshanand Acharya Swamiji",
         },
     ],
 };
 
 const jawaharSinghBedhamMeeting: Program = {
-    folder: "JawaharSinghBedhamMeeting",
-    title: "A special meeting with Shri Jawahar Singh Bedham",
-    desc: "Moments from a special meeting with Shri Jawahar Singh Bedham.",
+    folder: "At Rajasthan",
+    title: "At Rajasthan",
+    desc: "Moments from a special meetings at Rajasthan",
     images: [
         {
             src: "/parishad-01.webp",
-            title: "A special meeting with Shri Jawahar Singh Bedham",
-            description: "A special meeting with Shri Jawahar Singh Bedham.",
-        },
-        {
-            src: "/parishad1.webp",
-            title: "A special meeting with Shri Jawahar Singh Bedham",
-            description: "A special meeting with Shri Jawahar Singh Bedham.",
+            title: "A special meeting with Shri Jawahar Singh Bedham Ji.",
+            description: "A special meeting with Shri Jawahar Singh Bedham Ji.",
         },
         {
             src: "/parishad-02.webp",
-            title: "A special meeting with Shri Jawahar Singh Bedham",
-            description: "A special meeting with Shri Jawahar Singh Bedham.",
+            title: "A special meeting with Shri Jawahar Singh Bedham Ji.",
+            description: "A special meeting with Shri Jawahar Singh Bedham Ji.",
         },
         {
             src: "/parishad-03.webp",
-            title: "A special meeting with Shri Jawahar Singh Bedham",
-            description: "A special meeting with Shri Jawahar Singh Bedham.",
+            title: "A special meeting with Shri Jawahar Singh Bedham Ji.",
+            description: "A special meeting with Shri Jawahar Singh Bedham Ji.",
         },
         {
             src: "/parishad-04.webp",
-            title: "A special meeting with Shri Jawahar Singh Bedham",
-            description: "A special meeting with Shri Jawahar Singh Bedham.",
+            title: "A special meeting with Shri Jawahar Singh Bedham Ji.",
+            description: "A special meeting with Shri Jawahar Singh Bedham Ji.",
         },
         {
             src: "/parishad-05.webp",
-            title: "A special meeting with Shri Jawahar Singh Bedham",
-            description: "A special meeting with Shri Jawahar Singh Bedham.",
+            title: "A special meeting with Shri Jawahar Singh Bedham Ji.",
+            description: "A special meeting with Shri Jawahar Singh Bedham Ji.",
+        },
+        {
+            src: "/RajGaushala.webp",
+            title: "Visit to Raj Gaushala",
+            description: "A visit to Raj Gaushala and its cows.",
+        },
+        {
+            src: "/RajGaushala-2.webp",
+            title: "Visit to Raj Gaushala with Shri Madan Dilawar Ji (Cabinet Minister for School Education in Rajasthan)",
+            description: "A visit to Raj Gaushala and its cows.",
+        },
+        {
+            src: "/RajGaushala-1.webp",
+            title: "Visit to Raj Gaushala with Shri Madan Dilawar Ji (Cabinet Minister for School Education in Rajasthan)",
+            description: "A visit to Raj Gaushala and its cows.",
+        },
+        {
+            src: "/RajGaushala-3.webp",
+            title: "Visit to Raj Gaushala with Shri Madan Dilawar Ji (Cabinet Minister for School Education in Rajasthan)",
+            description: "A visit to Raj Gaushala and its cows.",
+        },
+        {
+            src: "/RajGaushala-4.webp",
+            title: "Visit to Raj Gaushala with Shri Madan Dilawar Ji (Cabinet Minister for School Education in Rajasthan)",
+            description: "A visit to Raj Gaushala and its cows.",
         },
     ],
+};
+
+const randomClicks: Program = {
+    folder: "RandomClicks",
+    title: "Random Clicks",
+    desc: "Candid moments captured along the way.",
+    images: [6, 7, 8, 9, 10, 11].map((number) => ({
+        src: `/sdf (${number}).webp`,
+        title: `A candid moment ${String(number - 5).padStart(2, "0")}`,
+        description: "",
+    })),
 };
 
 
@@ -344,14 +389,23 @@ const categories = [
     oneNationOneElectionUttarakhand,
     goaSpiritualFestival,
     jawaharSinghBedhamMeeting,
+    randomClicks,
 ];
 
 export default function InitiativesContent() {
+    const [activeCategoryIndex, setActiveCategoryIndex] = useState(0);
     const [selectedCategory, setSelectedCategory] = useState<Program | null>(null);
+    const [selectedImageIndex, setSelectedImageIndex] = useState(0);
+    const activeCategory = categories[activeCategoryIndex];
+
+    const openImage = (index: number) => {
+        setSelectedImageIndex(index);
+        setSelectedCategory(activeCategory);
+    };
 
     return (
         <>
-            <section className="bg-background px-8 py-16 md:px-16 md:py-24">
+            <section className="bg-background px-5 py-16 md:px-10 md:py-24">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
@@ -365,62 +419,95 @@ export default function InitiativesContent() {
                     </h2>
                 </motion.div>
 
-                <div className="mx-auto mt-14 grid max-w-6xl grid-cols-1 gap-8 md:grid-cols-2">
-                    {categories.map((category, index) => (
-                        <motion.article
-                            key={category.folder}
-                            initial={{ opacity: 0, y: 30 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true, amount: 0.3 }}
-                            transition={{
-                                duration: 0.6,
-                                delay: index * 0.08,
-                                ease: [0.22, 1, 0.36, 1],
-                            }}
-                            className="overflow-hidden rounded-3xl border border-accent/20 bg-white"
-                        >
-                            {category.images[0] ? (
-                                <div className="relative aspect-16/10 w-full bg-primary-text/5">
-                                    <Image
-                                        src={category.images[0].src}
-                                        alt={category.images[0].title}
-                                        fill
-                                        sizes="(min-width: 768px) 50vw, 100vw"
-                                        className="object-cover"
-                                    />
-                                </div>
-                            ) : (
-                                <ImagePlaceholder
-                                    label="Photos coming soon"
-                                    className="aspect-16/10 w-full rounded-none border-0"
-                                />
-                            )}
-
-                            <div className="min-h-60 p-7 md:p-8">
-                                <h3 className="font-heading text-2xl text-primary-text">
-                                    {category.title}
-                                </h3>
-                                <p className="mt-4 text-base leading-7 text-secondary-text">
-                                    {category.desc}
-                                </p>
+                <div className="mx-auto mt-12 grid max-w-7xl grid-cols-1 gap-8 md:grid-cols-[240px_minmax(0,1fr)] md:gap-8">
+                    <aside aria-label="Initiative categories" className="self-start md:sticky md:top-8">
+                        <h3 className="mb-4 px-2 font-heading text-xl text-primary-text">Categories</h3>
+                        <nav className="flex gap-2 overflow-x-auto pb-3 md:flex-col md:overflow-visible md:pb-0">
+                            {categories.map((category, index) => (
                                 <button
+                                    key={category.folder}
                                     type="button"
-                                    onClick={() => setSelectedCategory(category)}
-                                    className="mt-6 cursor-pointer text-sm font-semibold uppercase tracking-[0.16em] text-accent transition-colors hover:text-highlight"
+                                    aria-pressed={activeCategoryIndex === index}
+                                    onClick={() => setActiveCategoryIndex(index)}
+                                    className={`shrink-0 rounded-xl px-4 py-3 text-left text-sm font-semibold transition-colors md:w-full ${
+                                        activeCategoryIndex === index
+                                            ? "bg-accent text-white shadow-sm"
+                                            : "bg-white text-primary-text hover:bg-accent/10"
+                                    }`}
                                 >
-                                    Get Involved →
+                                    {category.title}
                                 </button>
-                            </div>
-                        </motion.article>
-                    ))}
-                </div>
+                            ))}
+                        </nav>
+                    </aside>
 
+                    <div aria-live="polite" className="min-w-0">
+                        <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
+                            <div>
+                                <h3 className="font-heading text-2xl text-primary-text md:text-3xl">
+                                    {activeCategory.title}
+                                </h3>
+                                <p className="mt-2 max-w-3xl text-sm leading-6 text-secondary-text md:text-base">
+                                    {activeCategory.desc}
+                                </p>
+                            </div>
+                            <span className="text-sm font-medium text-secondary-text">
+                                {activeCategory.images.length} photos
+                            </span>
+                        </div>
+
+                        {activeCategory.images.length > 0 ? (
+                            <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-3">
+                                {activeCategory.images.map((image, index) => (
+                                    <motion.button
+                                        key={`${image.src}-${index}`}
+                                        type="button"
+                                        onClick={() => openImage(index)}
+                                        initial={{ opacity: 0, y: 16 }}
+                                        whileInView={{ opacity: 1, y: 0 }}
+                                        viewport={{ once: true, amount: 0.15 }}
+                                        transition={{ duration: 0.35, delay: Math.min(index * 0.025, 0.2) }}
+                                        className="group overflow-hidden rounded-2xl border border-accent/15 bg-white text-left shadow-sm transition hover:-translate-y-0.5 hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                                        aria-label={`Open ${image.title || activeCategory.title}, photo ${index + 1}`}
+                                    >
+                                        <div className="relative aspect-[4/3] w-full overflow-hidden bg-primary-text/5">
+                                            <Image
+                                                src={image.src}
+                                                alt={image.title || `${activeCategory.title} photo ${index + 1}`}
+                                                fill
+                                                sizes="(min-width: 1280px) 28vw, (min-width: 640px) 45vw, 100vw"
+                                                className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                                            />
+                                        </div>
+                                        <div className="p-4">
+                                            <p className="font-semibold leading-snug text-primary-text">
+                                                {image.title || activeCategory.title}
+                                            </p>
+                                            {image.description && (
+                                                <p className="mt-1 line-clamp-2 text-sm leading-6 text-secondary-text">
+                                                    {image.description}
+                                                </p>
+                                            )}
+                                        </div>
+                                    </motion.button>
+                                ))}
+                            </div>
+                        ) : (
+                            <div className="rounded-2xl border border-dashed border-accent/30 bg-white p-10 text-center text-secondary-text">
+                                Photos coming soon.
+                            </div>
+                        )}
+                    </div>
+                </div>
             </section>
 
             <ProgramGallery
                 program={selectedCategory}
+                initialIndex={selectedImageIndex}
                 onClose={() => setSelectedCategory(null)}
             />
         </>
     );
 }
+
+

@@ -9,21 +9,24 @@ import type { Program } from "@/lib/programs";
 
 type ProgramGalleryProps = {
     program: Program | null;
+    initialIndex?: number;
     onClose: () => void;
 };
 
 export default function ProgramGallery({
     program,
+    initialIndex = 0,
     onClose,
 }: ProgramGalleryProps) {
-    const [index, setIndex] = useState(0);
+    const [index, setIndex] = useState(initialIndex);
     const [trackWidth, setTrackWidth] = useState(0);
 
     const trackRef = useRef<HTMLDivElement>(null);
 
     useEffect(() => {
-        setIndex(0);
-    }, [program?.folder]);
+        const lastIndex = Math.max(0, (program?.images.length ?? 1) - 1);
+        setIndex(Math.min(Math.max(initialIndex, 0), lastIndex));
+    }, [program?.folder, initialIndex, program?.images.length]);
 
     useEffect(() => {
         if (!program) return;
